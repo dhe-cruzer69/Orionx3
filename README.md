@@ -1,4 +1,4 @@
-# OmniForge – Free Local AI Workbench Orchestrator
+# Orionx3
 
 A complete, free implementation of the “Hermes-like layer above” described in the OmniForge concept.
 
